@@ -1,5 +1,5 @@
-- [Setup](#setup)
-- [Overview](#overview)
+- [Overview](https://github.com/prak112/Image-Barter-Bazaar/wiki)
+- [Setup Environment]()
 - [Walk-through](#walk-through)
 - [Tools](#tools)
 - [Resources](#resources)
