@@ -3,13 +3,8 @@
 
 <hr>
 
-# Contents
-- [Setup](#setup)
-- [Overview](#overview)
-- [Walk-through](#walk-through)
-- [Tools](#tools)
-- [Resources](#resources)
-- [Credits](#credits)
+# Setup
+- Please refer to the [Guidebook](/docs/GUIDE.md) for steps to setup the development environment and execute the project.
 
 </br>
 <hr>
