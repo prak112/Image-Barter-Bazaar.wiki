@@ -21,23 +21,24 @@
 - Figma UI Designs : 
 <!---- [link text](files/path/to/file "ALT TEXT") ---->
 <!---- [[/images/path/to/image.ext|ALT TEXT]] ---->
+
 - **Home**
-[[/images/design/home.png|Home]]
+[[/images/design/HOME.png|Home]]
 
 - **Login**
-[[/images/design/login.png|Login]]
+[[/images/design/LOGIN.png|Login]]
 
 - **Sign Up**
-[[/images/design/signup.png|Sign Up]]
+[[/images/design/SIGNUP.png|Sign Up]]
 
 - **Products**
-[[/images/design/products.png|Products]]
+[[/images/design/PRODUCTS.png|Products]]
 
 - **Checkout**
-[[/images/design/checkout.png|Checkout]]
+[[/images/design/CHECKOUT.png|Checkout]]
 
 - **Admin**
-[[/images/design/admin.png|Admin]]
+[[/images/design/ADMIN.png|Admin]]
 
 <br>
 <hr>
