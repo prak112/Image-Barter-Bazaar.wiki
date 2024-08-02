@@ -18,7 +18,7 @@
 - [X] Customise Django Admin functionality through Backend
 - [X] Customise Django Admin layout and styles
 - Figma Design pages : 
- - [Login](images/design/LOGIN.png "Login page"). 
+   - [Login](images/design/LOGIN.png "Login page") 
 <!---- [link text](files/path/to/file "ALT TEXT") ---->
 
 <br>
