@@ -1,5 +1,5 @@
 - [Overview](/Image-Barter-Bazaar.wiki/Home.md)
-- [Implementation Plan](/Image-Barter-Bazaar.wiki/Plan.md)
+- [Implementation Plan](/Plan.md)
 - [App Walkthrough](/Image-Barter-Bazaar.wiki/Info.md)
 - [Workflows](/Image-Barter-Bazaar.wiki/Workflows.md)
 - [Enhancement Plan](/Image-Barter-Bazaar.wiki/Add-ons.md)
