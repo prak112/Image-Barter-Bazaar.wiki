@@ -16,8 +16,9 @@
 - [X] Look for inspiration online from various existing online stores. 
 - [X] The target screen size is 1920 × 1080, but the page must also look good on larger screens. No need to make less than 1920x1080 or mobile view.
 - [X] Customise Django Admin functionality through Backend
-- [ ] Customise Django Admin layout and styles
-- You can find Figma Design pages [here](images/design/ "UI Design"). 
+- [X] Customise Django Admin layout and styles
+- Figma Design pages : 
+ - [Login](images/design/LOGIN.png "Login page"). 
 <!---- [link text](files/path/to/file "ALT TEXT") ---->
 
 <br>
@@ -51,9 +52,9 @@ Footer
    - [X] Sends the order (not yet a real order, the information is only sent to the server)
 
 6. [X] Order confirmation page
-   -[X] After the order, the user will be notified of the order's success.
+   - [X] After the order, the user will be notified of the order's success.
 
-<br>
+</br>
 <hr>
 
 # Functionality
