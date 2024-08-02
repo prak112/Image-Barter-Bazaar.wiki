@@ -17,7 +17,7 @@
 - [X] The target screen size is 1920 × 1080, but the page must also look good on larger screens. No need to make less than 1920x1080 or mobile view.
 - [X] Customise Django Admin functionality through Backend
 - [ ] Customise Django Admin layout and styles
-- You can find Figma Design pages [here](/Image-Barter-Bazaar.wiki/images/design).
+- You can find Figma Design pages [here](https://github.com/prak112/Image-Barter-Bazaar/wiki/images/design).
 
 <br>
 <hr>
