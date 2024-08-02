@@ -38,4 +38,4 @@ In brief, currently the application is capable of performing the following funct
 </br>
 <hr>
 
-[Back To README](/README.md)
+[Back To README](/Image-Barter-Bazaar#-ecommerce-photo-store----image-barter-bazaar--)
