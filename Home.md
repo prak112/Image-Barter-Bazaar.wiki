@@ -1,11 +1,16 @@
 
 <h1 align="center"> Welcome to the 🎨 <i>Image Barter Bazaar</i> 📸 Wiki! </h1>
 
-# Aim
-The aim of the project is to build a functional E-commerce platform with a built-in payment gateway. For tech stack check [Tools](#tools). The platform being a skills demonstration for Full-Stack Development will have browsing functionality and a barter-exchange checkout.
+<hr>
+<hr>
+
+# Overview
+- *Image Barter Bazaar* is a functional e-commerce platform for photographers, artists, and enthusiasts to barter images. The platform showcases nature-themed photos and art from sources like Pexels and Bing Copilot Designer.
+- Users can upload images as payment. 
+- Built with Django, it features user authentication, product browsing, search filters, and a shopping cart. 
 
 # Resources
-**PG's Picsies** is a Photo store similar to ShutterStock, Pexels, FreePik, etc. Images advertised on the platform will be loaned (check [Credits](#credits)). The website consists of :
+**PG's Picsies** is a Photo store similar to ShutterStock, Pexels, FreePik, etc. Images advertised on the platform are borrowed with citation wherever needed. The website consists of :
 - Images themed on the platform is *Nature*
 - Art from *Bing Copilot Designer*
 - Photos from *Pexels*
@@ -26,15 +31,11 @@ In brief, currently the application is capable of performing the following funct
 <br>
 
 ## Functionality
-The application is fully-functional on a fundamental level (check [Walk-through](#walk-through))
-<br>
-The application will be updated at every chance available, for advanced functionality (check [ADD-ONS](/docs/ADD-ONS.md)) 
+- The application is fully-functional on a fundamental level (check [Walkthrough](/Image-Barter-Bazaar.wiki/Info.md)
+
+- The application will be updated at every chance available, for advanced functionality (check [Add-ons](/Image-Barter-Bazaar.wiki/Add-ons.md) )
+
 </br>
 <hr>
 
-- Jump to either of the sections below for a glimpse
-
-> [Workflow](/docs/PROCESS_FLOWS.md) | [Walkthrough](#walkthrough) | [Database Schema](/docs/PROCESS_FLOWS.md) | [Features Implemented](#features-implemented)
-
-<br>
-<hr>
+[Back To README](/README.md)
