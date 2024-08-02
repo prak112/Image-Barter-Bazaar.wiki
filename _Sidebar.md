@@ -1,5 +1,5 @@
 - [Overview](https://github.com/prak112/Image-Barter-Bazaar/wiki)
 - [Implementation Plan](https://github.com/prak112/Image-Barter-Bazaar/wiki/Plan)
-- [App Walkthrough](/Image-Barter-Bazaar.wiki/Info.md)
-- [Workflows](/Image-Barter-Bazaar.wiki/Workflows.md)
-- [Enhancement Plan](/Image-Barter-Bazaar.wiki/Add-ons.md)
+- [App Walkthrough](https://github.com/prak112/Image-Barter-Bazaar/wiki/Info)
+- [Workflows](https://github.com/prak112/Image-Barter-Bazaar/wiki/Workflows)
+- [Enhancement Plan](https://github.com/prak112/Image-Barter-Bazaar/wiki/Add-ons)
