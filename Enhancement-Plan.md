@@ -3,10 +3,17 @@
 <hr>
 <hr>
 
-# GOAL
+# Contents
+- [Motivation](#motivation)
+- [Features In Progress](#features-in-progress)
+
+</br>
+<hr>
+
+# Aim
  To evolve/advance the current application to a Single-Page Application (SPA) using Javascript and React.
 
-# REASON
+# Motivation
 - Key features of an SPA include :
     - No page refresh on page change
     - Fast, as most resources (HTML/CSS/Scripts) are only loaded once
@@ -23,10 +30,8 @@
 <hr>
 
 # Features In Progress
-- The following features are updated not neccessarily in sequence.
-- Currently learning Javascript, hence would start updating from [Client-side interaction](#client-side-interaction)
-
-
+- The following features are updated not necessarily in sequence.
+- Currently learning JavaScript, hence would start updating from [Client-side interaction](#client-side-interaction)
 
 ## Real-time Updates (WebSockets)
 - [ ] WebSocket Basics: Understand WebSocket communication using Django Channels .
@@ -45,7 +50,7 @@
 - Resources: SQL tutorials, SQL optimization guides.
 
 ## Client-side interaction 
-### Fundamental Javascript
+### Fundamental JavaScript
 - [X] JavaScript Fundamentals: Start learning JavaScript from scratch (Vanilla JS).
 - [X] Interactive Features: Enhance your product pages with basic interactivity.
 - Resources: MDN JavaScript guide, JavaScript.info, freeCodeCamp's JavaScript curriculum.
@@ -67,5 +72,5 @@
 - Resources: Django testing documentation, deployment guides.
 
 
-<br>
+</br>
 <hr>
