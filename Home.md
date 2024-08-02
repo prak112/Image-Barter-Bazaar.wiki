@@ -38,4 +38,3 @@ In brief, currently the application is capable of performing the following funct
 </br>
 <hr>
 
-[Back To README](/prak112/Image-Barter-Bazaar/#) | [Back To HOME](/prak112/Image-Barter-Bazaar/wiki)
