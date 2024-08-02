@@ -9,7 +9,8 @@
 - After defining the required models the changes are updated through 'Migrations', which translate the instructions in `models.py` to the database to create/update tables
 - Database schema (below) defines the logical flow of data through the application backend
 
-![Database Schema](/images/design/DATABASE-SCHEMA.png)
+![[/images/design/DATABASE-SCHEMA.png|Database-Schema]]
+<!---- [[/images/path/to/image.ext|ALT TEXT]] ---->
 
 
 <br>

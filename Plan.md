@@ -17,9 +17,27 @@
 - [X] The target screen size is 1920 × 1080, but the page must also look good on larger screens. No need to make less than 1920x1080 or mobile view.
 - [X] Customise Django Admin functionality through Backend
 - [X] Customise Django Admin layout and styles
-- Figma Design pages : 
-   - [Login](images/design/LOGIN.png "Login page") 
+
+- Figma UI Designs : 
 <!---- [link text](files/path/to/file "ALT TEXT") ---->
+<!---- [[/images/path/to/image.ext|ALT TEXT]] ---->
+- **Home**
+[[/images/design/home.png|Home]]
+
+- **Login**
+[[/images/design/login.png|Login]]
+
+- **Sign Up**
+[[/images/design/signup.png|Sign Up]]
+
+- **Products**
+[[/images/design/products.png|Products]]
+
+- **Checkout**
+[[/images/design/checkout.png|Checkout]]
+
+- **Admin**
+[[/images/design/admin.png|Admin]]
 
 <br>
 <hr>

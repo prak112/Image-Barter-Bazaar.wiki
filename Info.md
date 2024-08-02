@@ -18,12 +18,12 @@
     - View or edit their profiles, 
     - Browse or search for products and
     - Proceed to [**Checkout**](#checkout) to barter an image in exchange for the images they would like to own
-- **User *login* page**
-[[/images/screenshots/login.png|Login Page]]
-
-<!---
+<!--- To insert images :
 [[/images/path/to/image.ext|ALT TEXT]]
 --->
+
+- **User *login* page**
+[[/images/screenshots/login.png|Login Page]]
 
 - **User *registration* page** ( logo and text remain the same for sign up page as well )
 [[images/screenshots/signup.png|Sign Up Page]]
@@ -43,9 +43,11 @@
     - browse images in 'Products'
 
 - **Non-User *Home* page**
-![Non-User Home page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/home-nonUser.png)
+[[/images/screenshots/home-nonUser.png|Non-User Home page]]
+
+
 - **User *Home* page** 
-![User Home page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/home-user.png)
+[[/images/screenshots/home-user.png|User Home page]]
 
 <br>
 
@@ -67,7 +69,7 @@
     - All Carted items & Orders are accessible
 
 - **Filter images by Type, Theme and Artist**
-![Products page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/products.png)
+[[/images/screenshots/products.png|Products page]]
 
 <br>
 
@@ -75,8 +77,9 @@
   - Displays all items added to *Cart*
   - Provides options to 'Change Quantity' or 'Remove', default quantity is 1
   - Provides options to 'Continue Shopping' or 'Proceed to Payment'
+
 - **Checkout view of verified Customer**
-![Checkout](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/checkout.png)
+[[/images/screenshots/checkout.png|Checkout]]
 
 <br>
 
@@ -86,12 +89,15 @@
   - Explains payment procedure
   - Information about payment is to be filled in the form
   - Upon successful payment, redirects to *Home* page with success message
+
 - **Payment view - payment procedure & items summary**
-![Payment summary](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/payment1.png)
+[[/images/screenshots/payment1.png|Payment summary]]
+
 - **Payment view - payment information**
-![Payment details](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/payment2.png)
+[[/images/screenshots/payment2.png|Payment details]]
+
 - **Successful Payment view - order & payment confirmation message**
-![Payment success message](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/payment-success.png)
+[[/images/screenshots/payment-success.png|Payment success message]]
 
 <br>
 <hr>
