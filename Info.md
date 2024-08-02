@@ -20,12 +20,13 @@
     - Proceed to [**Checkout**](#checkout) to barter an image in exchange for the images they would like to own
 - **User *login* page**
 [[/images/screenshots/login.png|Login Page]]
+
+<!---
 [[/images/path/to/image.ext|ALT TEXT]]
-
-
+--->
 
 - **User *registration* page** ( logo and text remain the same for sign up page as well )
-![Sign Up page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/signup.png)
+[[images/screenshots/signup.png|Sign Up Page]]
 
 <br>
 
