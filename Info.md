@@ -19,7 +19,7 @@
     - Browse or search for products and
     - Proceed to [**Checkout**](#checkout) to barter an image in exchange for the images they would like to own
 - **User *login* page**
-[![Login page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/login.png)](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/login.png)
+![Login page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/login.png)
 
 - **User *registration* page** ( logo and text remain the same for sign up page as well )
 ![Sign Up page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/signup.png)
@@ -37,9 +37,7 @@
   - Unauthenticated Users can still :
     - search for images using the Search bar,
     - browse images in 'Products'
-<!--
-![Text](path/to/image)
--->
+
 - **Non-User *Home* page**
 ![Non-User Home page](https://github.com/prak112/Image-Barter-Bazaar/raw/main/images/screenshots/home-nonUser.png)
 - **User *Home* page** 
