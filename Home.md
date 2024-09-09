@@ -33,7 +33,7 @@ In brief, currently the application is capable of performing the following funct
 ## Functionality
 - The application is fully-functional on a fundamental level (check [Walkthrough](https://github.com/prak112/Image-Barter-Bazaar/wiki/Application-Walkthrough) )
 
-- The application will be updated at every chance available, for advanced functionality (check [Add-ons](https://github.com/prak112/Image-Barter-Bazaar/wiki/Add-ons) )
+- The application will be updated at every chance available, for advanced functionality (check [Add-ons](https://github.com/prak112/Image-Barter-Bazaar/wiki/Enhancement-Plan) )
 
 </br>
 <hr>
